@@ -6,4 +6,7 @@ I am studying automation，so I don't know much about software development becau
 
 ---
 
+<h1>F*** Electron, F*** Chromiums.</h1>
+
+
 [My Website](https://sakurday.com)
